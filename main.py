@@ -16,8 +16,6 @@ app = FastAPI()
 
 from fastapi.middleware.cors import CORSMiddleware
 
-# ... (after app = FastAPI())
-
 app.add_middleware(
     CORSMiddleware,
     # For college projects, ["*"] is the easiest way to allow all frontends
